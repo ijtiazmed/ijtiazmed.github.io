@@ -1,6 +1,6 @@
 :root{
   --bg:#F5F6F8;--surface:#FFFFFF;--ink:#0B1630;--ink2:#3B4763;--muted:#5F6A82;--line:#E2E6EE;
-  --brand:#0F1E3D;--gold:#D4A23A;--goldText:#8C6418;--link:#0F1E3D;--tint:#FBF6EA;
+  --brand:#0F1E3D;--gold:#E2BE6C;--goldText:#8C6418;--link:#0F1E3D;--tint:#FBF6EA;
   color-scheme:light dark;
 }
 @media (prefers-color-scheme:dark){:root{
